@@ -1,12 +1,12 @@
 # Weight Goal Bot
 
-Bot de código aberto para acompanhar metas de perda de peso em grupos. Está disponível em inglês, russo e chinês.
+Bot de código aberto para avançar rumo à meta de peso junto com o seu grupo. Fala português de forma natural e está disponível em nove idiomas.
 
 ## Informações básicas
 
 - **Nome:** Weight Goal Bot
 - **Tipo:** Bot
-- **Idiomas:** Inglês, russo e chinês
+- **Idiomas:** Português, inglês, russo, chinês, espanhol, alemão, francês, japonês e indonésio
 - **Telegram:** https://t.me/my_weight_goal_bot
 - **Código-fonte:** https://github.com/IgorShadurin/weight-telegram-bot
 - **Licença:** Apache-2.0
