@@ -24,3 +24,4 @@ Uma lista dos melhores canais, grupos e bots do Telegram em português.
 ## Bots Telegram
 
 EOF
+- [IMBA Wallet Bot](https://t.me/imbawallet_bot) — Carteira cripto multi-chain (USDT TRC-20/TON, TON, BTC), cartões virtuais Visa/Mastercard (Apple Pay, Google Pay, 3-D Secure), eSIM de viagem em 150+ países e 20.000+ gift cards ([imbawallet.com](https://imbawallet.com/)).
